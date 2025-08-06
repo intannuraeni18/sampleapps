@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@drawable/profil"
+    >
+
+
+    <ImageView
+        android:id="@+id/per"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/cat"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="120dp"
+        />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_centerInParent="true"
+        android:layout_gravity="center"
+        android:layout_margin="30dp"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginStart="21dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="27dp"
+        android:layout_marginBottom="22dp"
+        android:backgroundTint="@android:color/white"
+        android:clipToPadding="false"
+        android:elevation="6dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:paddingTop="30dp"
+        android:paddingBottom="32dp">
+
+    <TextView
+        android:id="@+id/login"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LOGIN USER"
+        android:layout_below="@id/per"
+        android:layout_marginTop="150dp"
+        android:layout_centerHorizontal="true"
+        android:textStyle="bold"
+        android:textSize="30dp"
+        android:textColor="#566D7E"
+        />
+    <EditText
+        android:id="@+id/name"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#0B0B0B"
+        android:ems="10"
+        android:hint="Username"
+        android:inputType="text"
+        android:textColor="#0B0B0B"
+        android:textColorLink="#0D0D0D"
+        android:textSize="20sp"
+        android:layout_below="@+id/login"
+        android:layout_marginLeft="25dp"
+        android:layout_marginRight="25dp"
+        android:layout_marginTop="30dp"
+        android:layout_centerHorizontal="true"
+        android:textAlignment="center"
+        android:textColorHint="#0E0F0F"
+
+        />
+    <EditText
+        android:id="@+id/pas"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/name"
+        android:layout_centerHorizontal="true"
+        android:layout_marginLeft="25dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginRight="25dp"
+        android:backgroundTint="#090909"
+        android:ems="10"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:textAlignment="center"
+        android:textColor="#0B0B0B"
+        android:textColorHint="#0C0D0D"
+        android:textColorLink="#090909"
+        android:textSize="20sp"
+        />
+
+    <Button
+        android:id="@+id/lo"
+        android:layout_width="350dp"
+        android:layout_height="60dp"
+        android:backgroundTint="#566D7E"
+        android:text="LOGIN"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_margin="20dp"
+        android:layout_below="@id/pas"
+        android:layout_centerHorizontal="true"
+        />
+
+    </LinearLayout>
+
+</RelativeLayout>
